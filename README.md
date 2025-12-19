@@ -5,6 +5,8 @@ Original author and creator of this project: https://github.com/3DChameleon/3DCh
 I have made a new board for the 3D Chameleon with added labled outputs for Servo, Oled and various text label to the different parts outlined to make it easier for the user to assemble the connections to the board.
 There is also an updated Gerber file made for the project under the folder production. Inside the same folder are the necessary files if you would like some PCB manufacturer to assemble the card for you.
 
+Under the folder bom you will find an HTML file that visually show you where to place each component on the board.
+
 There are also some minor change in the SelectorFirmwareMK4.1.ino:
 - filamentPin have been added for specific use for the servo and the 3D Clippy
 - Both drivers are powered down during the use of the servo
