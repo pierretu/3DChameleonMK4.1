@@ -11,6 +11,7 @@ There are also some minor change in the SelectorFirmwareMK4.1.ino:
 - filamentPin have been added for specific use for the servo and the 3D Clippy
 - Both drivers are powered down during the use of the servo
 
+Software used to revise the original project was KiCad 9.0
 
 ---
 Welcome to the 3DChameleon 4 Color Changer Source Respository
