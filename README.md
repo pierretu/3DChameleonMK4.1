@@ -13,6 +13,9 @@ There are also some minor change in the SelectorFirmwareMK4.1.ino:
 
 Software used to revise the original project was KiCad 9.0
 
+![Preview of the front of the revised board](https://github.com/pierretu/3DChameleonMK4.1/blob/main/Project%20Files/3DChameleonMK4.1_revised_by_Audiophi-Front.png)
+![Preview of the back of the revised board](https://github.com/pierretu/3DChameleonMK4.1/blob/main/Project%20Files/3DChameleonMK4.1_revised_by_Audiophi-Back.png)
+
 ---
 Welcome to the 3DChameleon 4 Color Changer Source Respository
 
