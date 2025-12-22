@@ -37,7 +37,8 @@ Single Button Press Commands (count pulses of selector)
 Changes made by Pierre Tunander, pierre.tunander@gmail.com
 
 filamentPin have been added for use with servo. #DEFINE is found lower in the code and is connected to D7.
-Added code to turn both drivers off during the use of the servo while cutting.
+##Added code to turn both drivers off during the use of the servo while cutting.
+  -- Deducted from the code by advice from Bill on the discussion board on GitHub https://github.com/3DChameleon/3DChameleonMk4/discussions/51#discussioncomment-15318255
 
 */
 
@@ -728,7 +729,7 @@ void rotateSelector(bool direction, int moveDistance)
 
 // this cycles the servo between two positions
 void cutFilament() {
-  digitalWrite(selEnable, LOW); // disable selector stepper so we have power!
+  #digitalWrite(selEnable, LOW); // disable selector stepper so we have power!
   digitalWrite(extEnable, LOW); // disable extruder stepper so we have power!
   if(reverseServo==false)
   {
@@ -740,7 +741,7 @@ void cutFilament() {
     closeGillotine();
     openGillotine();
   }
-  digitalWrite(selEnable, HIGH);
+  #digitalWrite(selEnable, HIGH);
   digitalWrite(extEnable, HIGH);
 }
 
